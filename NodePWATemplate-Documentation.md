@@ -1,5 +1,3 @@
-# NodePWATemplate Documentation
-
 ## Features
 
 This template is packed with features and includes boiler plate code for the following:
